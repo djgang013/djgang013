@@ -96,11 +96,12 @@ GAMESFLIX is a gaming platform featuring interactive classic games, secure authe
 
 ---
 
+
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=djgang013&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
-  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=djgang013&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  
+  <img src="https://streak-stats.demolab.com?user=djgang013&theme=tokyonight&hide_border=true" height="180" alt="GitHub Streak"/>
 </p>
 
 ---
@@ -108,8 +109,9 @@ GAMESFLIX is a gaming platform featuring interactive classic games, secure authe
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=djgang013&theme=tokyonight&no-frame=true&margin-w=10" alt="GitHub Trophies"/>
+  <img src="https://gitshine.com/trophy?username=djgang013&theme=tokyonight&no-frame=true&no-bg=true&column=6" alt="GitHub Trophies"/>
 </p>
+
 
 ---
 
