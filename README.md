@@ -118,10 +118,14 @@ GAMESFLIX is a gaming platform featuring interactive classic games, secure authe
 ## 🔥 Contribution Graph
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/0e75b6/djgang013" alt="Zakaria's GitHub Contribution Graph" width="100%"/>
+  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=djgang013&theme=react-dark&hide_border=true" alt="GitHub Activity Graph" />
+  </a>
 </p>
-
 ---
+<p align="center">
+  <img src="https://ghchart.rshah.org/0e75b6/djgang013" alt="Zakaria's GitHub Contribution Graph" width="100%" />
+</p>
 
 ## ✨ Fun Fact
 
