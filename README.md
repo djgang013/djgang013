@@ -1,5 +1,6 @@
-<h1 align="center">Hi 👋, I'm Zakaria Loubaris</h1>
-<h3 align="center">A Passionate Software Engineer from Morocco 🇲🇦</h3>
+# Hi 👋, I'm Zakaria Loubaris
+
+<h3 align="center">5th-Year Software Engineering Student | Backend Developer | Morocco 🇲🇦</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=djgang013&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
@@ -8,18 +9,22 @@
 ---
 
 ## 🚀 About Me
-- 🎓 Software engineering student  
-- 💻 Passionate about backend, full-stack development, and distributed systems  
-- 🌱 Currently learning **Docker, Django, Laravel, C, and Cloud technologies** - 🎯 Always improving and building new projects  
+
+- 🎓 5th-year Software Engineering student at **EMSI (Morocco)**.
+- 💻 Interested in **Backend Development, REST APIs, and Full-Stack Development**.
+- ⚙️ Working with **Java, Spring Boot, Python, PHP, and Laravel**.
+- 🤖 Exploring **Artificial Intelligence, LLM integration, and intelligent automation**.
+- 🐳 Interested in distributed systems, containerization, and cloud technologies.
+- 🚀 Always learning, experimenting, and building practical projects.
 
 ---
 
 ## 🔗 Connect With Me
+
 <p align="left">
-  
-<a href="https://www.linkedin.com/in/zakarialoubaris-ingenieur" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40"/>
-</a>
+  <a href="https://www.linkedin.com/in/zakarialoubaris-ingenieur" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40"/>
+  </a>
 </p>
 
 ---
@@ -27,12 +32,22 @@
 ## 🌟 Featured Project: GAMESFLIX
 
 <p align="center">
- <img width="1886" height="901" alt="Screenshot 2026-03-08 003536" src="https://github.com/user-attachments/assets/50b6efd2-049c-4662-a4e6-658655e11071" />
-
+  <img width="1886" height="901" alt="GAMESFLIX Screenshot" src="https://github.com/user-attachments/assets/50b6efd2-049c-4662-a4e6-658655e11071" />
 </p>
 
-**A premium, full-stack gaming platform inspired by the UI/UX of Netflix and Steam.**
-Features stateless Java-powered classic games (like Tic-Tac-Toe and Rock-Paper-Scissors) with secure server-side AI, game-specific leaderboards, JWT authentication, user telemetry for playtime tracking, and a dynamic **"Console Mode"** with full gamepad support!
+**A full-stack gaming platform combining the experience of Netflix and Steam.**
+
+GAMESFLIX is a gaming platform featuring interactive classic games, secure authentication, player statistics, and competitive leaderboards.
+
+**Key Features:**
+- 🎮 Interactive games including Tic-Tac-Toe and Rock-Paper-Scissors.
+- 🔐 JWT-based authentication and secure backend architecture.
+- 🏆 Game-specific leaderboards and player statistics.
+- 📊 User telemetry and playtime tracking.
+- 🎮 Console Mode with gamepad support.
+- ⚙️ Java-powered backend with server-side game logic.
+
+**Technologies:**
 
 <p align="left">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
@@ -41,36 +56,44 @@ Features stateless Java-powered classic games (like Tic-Tac-Toe and Rock-Paper-S
   <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
-🔗 **[Frontend Repository](https://github.com/djgang013/gameflix-frontend)** | 🔗 **[Backend (Java) Repository](https://github.com/djgang013/gameflix)**
+🔗 **[Frontend Repository](https://github.com/djgang013/gameflix-frontend)** | 🔗 **[Backend Repository](https://github.com/djgang013/gameflix)**
 
 ---
 
 ## 🛠️ Languages & Tools
 
 ### 🌐 Frontend
+
 | HTML5 | CSS3 | JavaScript | React | TailwindCSS |
 |:---:|:---:|:---:|:---:|:---:|
 | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40" height="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40" height="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40"/> | <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40" height="40"/> |
 
 ### ⚙️ Backend & Frameworks
-| NodeJS | Express | Django | PHP | Laravel |
-|:---:|:---:|:---:|:---:|:---:|
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40" height="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="40" height="40"/> | <img src="https://cdn.worldvectorlogo.com/logos/django.svg" width="40" height="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40" height="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" width="40" height="40"/> |
+
+| Java | Spring Boot | Python | Django | PHP | Laravel |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="40" height="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/> | <img src="https://cdn.worldvectorlogo.com/logos/django.svg" width="40" height="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40" height="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" width="40" height="40"/> |
 
 ### 💻 Core Languages
+
 | Java | Python | C++ |
 |:---:|:---:|:---:|
 | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/> |
 
 ### 🗄️ Databases
+
 | MySQL | PostgreSQL | MongoDB | SQL Server |
 |:---:|:---:|:---:|:---:|
 | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40" height="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" height="40"/> | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40" height="40"/> | <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="40" height="40"/> |
 
-### 🔧 DevOps & Tools
+### 🔧 DevOps, Messaging & Tools
+
 | Docker | Git | Postman | RabbitMQ |
 |:---:|:---:|:---:|:---:|
 | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" height="40"/> | <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40"/> | <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="40" height="40"/> | <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" width="40" height="40"/> |
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -103,9 +126,10 @@ Features stateless Java-powered classic games (like Tic-Tac-Toe and Rock-Paper-S
 
 ---
 
-## ✨ Fun Fact  
-I love technology, gaming, anime, and building random projects just for fun 😄
+## ✨ Fun Fact
+
+I love technology, gaming, anime, and exploring new ideas through side projects. Always curious, always building! 😄
 
 ---
 
-⭐ **Feel free to explore my projects and leave a ⭐ if you like them!**
+⭐ **Feel free to explore my repositories and leave a star if you find something interesting!**
